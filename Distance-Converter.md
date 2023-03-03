@@ -1,2 +1,15 @@
-<img width="1440" alt="Screenshot 2023-03-03 at 11 33 49" src="https://user-images.githubusercontent.com/114679613/222711088-b27069a0-a497-44cb-b56b-f013d017efad.png">
+
+<img width="1440" alt="Screenshot 2023-03-03 at 21 04 41" src="https://user-images.githubusercontent.com/114679613/222829137-eefe4149-d2b6-483e-89fd-32c719f2c8db.png">
+
 First Trial Update
+
+<img width="1440" alt="Screenshot 2023-03-03 at 21 03 06" src="https://user-images.githubusercontent.com/114679613/222828996-002bce49-2b6a-41d7-9219-1f440a44919d.png">
+
+<img width="1440" alt="Screenshot 2023-03-03 at 21 02 54" src="https://user-images.githubusercontent.com/114679613/222829219-22e187ed-74f9-4a50-a6dc-ffc224dfd1bf.png">
+
+<img width="1440" alt="Screenshot 2023-03-03 at 21 02 44" src="https://user-images.githubusercontent.com/114679613/222829245-74ab283a-31cc-4439-997f-7e1e0f9ba8ce.png">
+
+<img width="1440" alt="Screenshot 2023-03-03 at 21 06 04" src="https://user-images.githubusercontent.com/114679613/222829408-1319d8aa-5507-4e16-a90d-a29228bcfe71.png">
+
+<img width="1440" alt="Screenshot 2023-03-03 at 21 06 24" src="https://user-images.githubusercontent.com/114679613/222829447-8a65c078-307f-43c8-b4e3-5cd366a39609.png">
+
