@@ -15,4 +15,6 @@ First Trial Update
 
 <img width="1440" alt="Screenshot 2023-03-04 at 20 55 11" src="https://user-images.githubusercontent.com/114679613/222928323-c738a416-3dcb-4d9b-b8da-9d2f38f5bc04.png">
 
+<img width="1440" alt="Screenshot 2023-03-04 at 22 36 31" src="https://user-images.githubusercontent.com/114679613/222931636-f6cca038-d9db-464e-9357-37111b467650.png">
+
 
