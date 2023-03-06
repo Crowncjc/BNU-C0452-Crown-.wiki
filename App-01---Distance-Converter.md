@@ -43,6 +43,8 @@ Only one of the the following features is required to achieve an outstanding app
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
+<img width="1276" alt="Screenshot 2023-03-06 at 13 29 39" src="https://user-images.githubusercontent.com/114679613/223123782-b3d82da1-f8d0-4296-91d5-375ef324f87f.png">
+
 
 ## Required Screen Shots
 ### Screen Shot 1 
