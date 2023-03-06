@@ -46,9 +46,13 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### UML Activity Diagram
 *The student should add an activity diagram here summarising the program activities*
 ### UML Class Diagram
+<img width="463" alt="Screenshot 2023-03-06 at 13 33 47" src="https://user-images.githubusercontent.com/114679613/223125362-48b7a13e-9206-4623-bf6b-c348721ed986.png">
+
 *The student should add a full class diagram here*
 ## Testing
 ### Console Screen Shots
+<img width="660" alt="Screenshot 2023-03-06 at 13 38 52" src="https://user-images.githubusercontent.com/114679613/223125893-79a6fa84-2326-47b8-b354-37d7086074ff.png">
+
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
 1. Starting the Application
 2. Inputting values
@@ -57,14 +61,15 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 *Please replace this example console screen shot*    
 
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+<img width="660" alt="Screenshot 2023-03-06 at 13 38 52" src="https://user-images.githubusercontent.com/114679613/223125945-b2c17690-4d0c-4359-95c3-5920d1349b34.png">
+   
 
 ### Web Screen Shots 
 *Please replace or remove these web example screen shots*    
 
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
+<img width="701" alt="Screenshot 2023-03-06 at 13 41 20" src="https://user-images.githubusercontent.com/114679613/223126493-8ef6df31-5fb5-4a22-b8c0-0608144db5c7.png">
+<img width="658" alt="Screenshot 2023-03-06 at 13 41 00" src="https://user-images.githubusercontent.com/114679613/223126570-867ef0e8-1e10-4536-bf06-2bfee0a91fbf.png">
+ 
     
 ### BMI Chart Used
 
@@ -73,8 +78,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | 17.23 | ok  |
+| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | 17.83 | ok |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
